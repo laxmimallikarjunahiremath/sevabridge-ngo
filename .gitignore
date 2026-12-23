@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.local
+
+# Build output
+dist/
+
+# Logs & Editor
+*.log
+.DS_Store
+.vscode/
+
+.vercel
+
+SevaBridge-NGO-Code.zip

@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  }
+
+  body {
+    @apply bg-slate-50 text-slate-800;
+  }
+}
+
+@layer utilities {
+  .card-surface {
+    @apply bg-white border border-slate-200/80 rounded-2xl shadow-sm transition-all duration-300;
+  }
+
+  .card-surface-hover {
+    @apply card-surface hover:shadow-md hover:-translate-y-0.5 hover:border-ngo-200;
+  }
+}

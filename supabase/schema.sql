@@ -1,0 +1,10 @@
+-- ============================================================================
+-- Combined Reference Script
+-- You may run supabase/migrations/001_initial_schema.sql followed by
+-- supabase/migrations/002_rls_policies.sql in the Supabase SQL Editor.
+--
+-- To promote your first Admin account after registering via User Registration:
+--   UPDATE public.profiles
+--   SET role = 'admin'
+--   WHERE email = 'your-admin-email@example.com';
+-- ============================================================================
